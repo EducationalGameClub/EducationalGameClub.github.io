@@ -824,7 +824,7 @@ async function main() {
     { from: './_gh-pages/collider2026.html', to: 'https://docs.google.com/presentation/d/1yh-SdomGXLuTS94SJwDwckcNEONgKcPLGMnD32U7gyM/edit?usp=sharing' },
     { from: './_gh-pages/wila-events.html', to: 'https://www.meetup.com/seattle-serious-social-impact-games-meetup/' },
     { from: './_gh-pages/events/next.html', to: nextEvent.eventUrl },
-    { from: './_gh-pages/suggestions.html', to: 'https://forms.gle/Sv7Y6ixNXw9oyFSc6' },
+    { from: './_gh-pages/suggestions.html', to: 'https://docs.google.com/forms/d/e/1FAIpQLSfD4QyJ_LoU389gtD-UtMk7zIpcl8mSD72BOTdOT9X6h4D5aw/viewform' },
   ];
 
   await handleVersionTxt({ outDirPath: './_gh-pages/' });
