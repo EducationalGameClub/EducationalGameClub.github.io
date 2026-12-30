@@ -812,7 +812,7 @@ async function main() {
       meetUrl: 'https://meet.google.com/byp-eawa-hbk',
       eventUrl: 'https://EducationalGameClub.com/events/2026-10/',
       image: { name: 'image.jpg', width: 1200, height: 630 },
-      // isPastEvent: true,
+      isPastEvent: true,
   
       inDirPath: './content/events/2026-10/',
       outDirPath: './_gh-pages/events/2026-10/',

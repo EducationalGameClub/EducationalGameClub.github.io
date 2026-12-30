@@ -30,12 +30,12 @@ Each month, we pick an educational game, play it, and then meet to discuss it. I
   </div>
 </div>
 
-<!-- <div class="emoji-paragraph">
+<div class="emoji-paragraph">
   <div class="emoji">📅&nbsp;</div>
   <div class="description">
-    <b>The next event</b> will take place in September and will be announced soon.
+    <b>The next event</b> will take place in January and will be announced soon.
   </div>
-</div> -->
+</div>
 
 <!-- <div class="emoji-paragraph">
   <div class="emoji">📅&nbsp;</div>
@@ -44,16 +44,17 @@ Each month, we pick an educational game, play it, and then meet to discuss it. I
   </div>
 </div> -->
 
-<div class="emoji-paragraph">
+<!-- <div class="emoji-paragraph">
   <div class="emoji">📅&nbsp;</div>
   <div class="description">
     Check out <a href="/events/next">our next event</a>.
   </div>
-</div>
+</div> -->
 
 <div style="opacity: 0.65; margin-top: 50px;">
   <h2>Past Events</h2>
   <ul>
+    <li><a href="/events/2026-10/">Discussion of Quantum Game</a> (Oct 2026)</li>
     <li><a href="/events/2026-09/">Discussion of Do I Have a Right?</a> (Sep 2026)</li>
     <li><a href="/events/2026-08/">Discussion of Antibody One</a> (Aug 2026)</li>
     <li><a href="/events/2026-07/">Discussion of Order of the Sinking Star</a> (Jul 2026)</li>
